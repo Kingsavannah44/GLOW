@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  
+  --color-brand-50: #FCF6F5;       /* Lightest ivory blush */
+  --color-brand-100: #FCEAE6;      /* Soft pale blush pink */
+  --color-brand-200: #F7DED9;      /* Pastel pink rose */
+  --color-brand-300: #EFA499;      /* Muted rose pink (Primary Pink Accent in Inspo Image) */
+  --color-brand-400: #E28C81;      /* Dusty rose accent */
+  --color-brand-500: #C7675A;      /* Rich terracotta rose */
+  --color-brand-600: #2C1B18;      /* Deep luxurious espresso/brown-black */
+  --color-brand-700: #442E2A;
+  --color-brand-800: #5C413D;
+  --color-brand-900: #755550;
+  --color-brand-950: #1D100F;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-[#2C1B18] bg-[#FCF6F5] antialiased;
+  }
+}
+
+/* Custom scrollbar for better visual experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GLOW",
+  "description": "A premium, elegant e-commerce experience for GLOW, a luxury skincare and beauty brand. Featuring high-end cleansers, active serums, whipped soufflé creams, overnight treatments, and dewy makeup products with routine bundles, a personalized skincare quiz, and an interactive shopping cart and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
